@@ -149,5 +149,12 @@ public class RomanNumeralsTests
         result.ShouldBe(4);
     }
 
+    [Test]
+    public void ShouldReturn9_WhenInputIsIX()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("IX");
+        result.ShouldBe(9);
+    }
+
 
 }
