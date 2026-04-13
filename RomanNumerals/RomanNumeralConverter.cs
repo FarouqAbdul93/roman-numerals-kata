@@ -19,5 +19,10 @@
             }
             return result;
         }
+
+        public static int ConvertToArabic(string numeral)
+        {
+            return 1;
+        }
     }
 }

@@ -5,6 +5,7 @@ namespace RomanNumerals.Tests;
 
 public class RomanNumeralsTests
 {
+    // convert from arabic numerals to roman numerals
     [Test]
     public void ShouldReturnI_WhenInputIs1()
     {
@@ -123,5 +124,16 @@ public class RomanNumeralsTests
         var result = RomanNumeralConverter.ConvertToRoman(3000);
         result.ShouldBe("MMM");
     }
+
+
+
+    // convert from roman numerals to arabic numerals
+     [Test]
+    public void ShouldReturn1_WhenInputIsI()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("I");
+        result.ShouldBe(1);
+    }
+
 
 }
