@@ -4,11 +4,124 @@ using Shouldly;
 namespace RomanNumerals.Tests;
 
 public class RomanNumeralsTests
-{ 
+{
     [Test]
     public void ShouldReturnI_WhenInputIs1()
     {
         var result = RomanNumeralConverter.ConvertToRoman(1);
         result.ShouldBe("I");
     }
+
+    [Test]
+    public void ShouldReturnII_WhenInputIs2()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(2);
+        result.ShouldBe("II");
+    }
+
+    [Test]
+    public void ShouldReturnIII_WhenInputIs3()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(3);
+        result.ShouldBe("III");
+    }
+
+    [Test]
+    public void ShouldReturnIV_WhenInputIs4()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(4);
+        result.ShouldBe("IV");
+    }
+    [Test]
+    public void ShouldReturnV_WhenInputIs5()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(5);
+        result.ShouldBe("V");
+    }
+
+
+    [Test]
+    public void ShouldReturnIX_WhenInputIs9()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(9);
+        result.ShouldBe("IX");
+    }
+
+    [Test]
+    public void ShouldReturnX_WhenInputIs10()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(10);
+        result.ShouldBe("X");
+    }
+
+    [Test]
+    public void ShouldReturnXL_WhenInputIs40()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(40);
+        result.ShouldBe("XL");
+    }
+
+    [Test]
+    public void ShouldReturnXLVII_WhenInputIs47()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(47);
+        result.ShouldBe("XLVII");
+    }
+
+    [Test]
+    public void ShouldReturnXC_WhenInputIs90()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(90);
+        result.ShouldBe("XC");
+    }
+
+    [Test]
+    public void ShouldReturnC_WhenInputIs100()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(100);
+        result.ShouldBe("C");
+    }
+
+    [Test]
+    public void ShouldReturnCD_WhenInputIs400()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(400);
+        result.ShouldBe("CD");
+    }
+
+    [Test]
+    public void ShouldReturnD_WhenInputIs500()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(500);
+        result.ShouldBe("D");
+    }
+
+    [Test]
+    public void ShouldReturnCM_WhenInputIs900()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(900);
+        result.ShouldBe("CM");
+    }
+
+    [Test]
+    public void ShouldReturnM_WhenInputIs1000()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(1000);
+        result.ShouldBe("M");
+    }
+
+    [Test]
+    public void ShouldReturnMMXXIV_WhenInputIs2024()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(2024);
+        result.ShouldBe("MMXXIV");
+    }
+
+    [Test]
+    public void ShouldReturnMMM_WhenInputIs3000()
+    {
+        var result = RomanNumeralConverter.ConvertToRoman(3000);
+        result.ShouldBe("MMM");
+    }
+
 }
