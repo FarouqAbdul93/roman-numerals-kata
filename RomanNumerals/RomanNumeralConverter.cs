@@ -22,7 +22,26 @@
 
         public static int ConvertToArabic(string numeral)
         {
-            return 1;
+            var romanToArabic = new Dictionary<char, int>
+            {
+                {'I', 1},
+                {'V', 5},
+                {'X', 10},
+                {'L', 50},
+                {'C', 100},
+                {'D', 500},
+                {'M', 1000}
+            };
+
+            int result = 0;
+
+            for (int i = 0; i < numeral.Length; i++)
+            {
+                result += romanToArabic[numeral[i]];
+            }
+            return result;
+
         }
+        
     }
 }

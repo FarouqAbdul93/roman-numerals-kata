@@ -135,5 +135,12 @@ public class RomanNumeralsTests
         result.ShouldBe(1);
     }
 
+    [Test]
+    public void ShouldReturn2_WhenInputIsII()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("II");
+        result.ShouldBe(2);
+    }
+
 
 }
