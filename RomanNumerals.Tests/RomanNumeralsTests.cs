@@ -128,7 +128,7 @@ public class RomanNumeralsTests
 
 
     // convert from roman numerals to arabic numerals
-     [Test]
+    [Test]
     public void ShouldReturn1_WhenInputIsI()
     {
         var result = RomanNumeralConverter.ConvertToArabic("I");
@@ -156,5 +156,46 @@ public class RomanNumeralsTests
         result.ShouldBe(9);
     }
 
+    [Test]
+    public void ShouldReturn47_WhenInputIsXLVII()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("XLVII");
+        result.ShouldBe(47);
+    }
 
+    [Test]
+    public void ShouldReturn90_WhenInputIsXC()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("XC");
+        result.ShouldBe(90);
+    }
+
+    [Test]
+    public void ShouldReturn400_WhenInputIsCD()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("CD");
+        result.ShouldBe(400);
+    }
+
+    [Test]
+    public void ShouldReturn900_WhenInputIsCM()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("CM");
+        result.ShouldBe(900);
+    }
+
+    [Test]
+    public void ShouldReturn2024_WhenInputIsMMXXIV()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("MMXXIV");
+        result.ShouldBe(2024);
+    }
+
+    [Test]
+    public void ShouldReturn3000_WhenInputIsMMM()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("MMM");
+        result.ShouldBe(3000);
+
+    }
 }
