@@ -37,7 +37,14 @@
 
             for (int i = 0; i < numeral.Length; i++)
             {
-                result += romanToArabic[numeral[i]];
+                if (i + 1 < numeral.Length && romanToArabic[numeral[i]] < romanToArabic[numeral[i + 1]])
+                {
+                    result -= romanToArabic[numeral[i]];
+                }
+                else
+                {
+                    result += romanToArabic[numeral[i]];
+                }
             }
             return result;
 

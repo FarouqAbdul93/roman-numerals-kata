@@ -142,5 +142,12 @@ public class RomanNumeralsTests
         result.ShouldBe(2);
     }
 
+    [Test]
+    public void ShouldReturn4_WhenInputIsIV()
+    {
+        var result = RomanNumeralConverter.ConvertToArabic("IV");
+        result.ShouldBe(4);
+    }
+
 
 }
